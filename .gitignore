@@ -1,0 +1,16 @@
+node_modules
+dist
+coverage
+.DS_Store
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+dataset/
+*.onnx
+.env
+.env.*
+!.env.example
+*.local
+*.log
+playwright-report/
+test-results/
